@@ -109,4 +109,4 @@ Every colour and bond is in [`build.py`](build.py). Edit the heir you want, then
 - **Honkai: Star Rail** and its logo and characters are trademarks of **HoYoverse / COGNOSPHERE**. This project is not affiliated with or endorsed by them.
 - **[Omarchy](https://omarchy.org/)**: the theme system this plugs into.
 
-The code (everything except `wallpapers/` and `assets/`) is MIT-licensed. See [LICENSE](LICENSE).
+The code (everything except `wallpapers/` and `assets/`) is licensed under the MIT + NO CLAUDE License (MITNC-1.0), a source-available license. See [LICENSE](LICENSE).
